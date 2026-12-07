@@ -33,26 +33,26 @@
     "typecheck": "tsc --project tsconfig.lint.json --noEmit"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@nestjs/common": "12.6.0",
-    "@nestjs/core": "12.6.0",
-    "@nestjs/testing": "12.6.0",
-    "@types/node": "26.6.6",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/testing": "12.6.3",
+    "@types/node": "26.6.11",
     "@vitest/coverage-v8": "^5.0.0",
     "knex": "3.3.0",
     "lefthook": "^2.1.4",
     "markdown-toc": "1.2.0",
-    "objection": "4.4.3",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "objection": "4.4.6",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
     "reflect-metadata": "0.2.2",
     "rimraf": "6.1.4",
     "rxjs": "7.8.2",
     "sqlite3": "6.0.1",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "@nestjs/common": "^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0",
@@ -66,8 +66,8 @@
     ]
   },
   "volta": {
-    "node": "26.13.1",
-    "pnpm": "12.23.0"
+    "node": "26.14.0",
+    "pnpm": "12.25.1"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }
